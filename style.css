@@ -1,0 +1,75 @@
+/* Couleurs */
+:root {
+  --bleu-fonce: #1F3A5F;
+  --beige-clair: #F5F5DC;
+  --blanc: #FFFFFF;
+}
+
+/* Reset simple */
+body, h1, h2, p, a {
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, Helvetica, sans-serif;
+  background-color: var(--beige-clair);
+  color: var(--bleu-fonce);
+  line-height: 1.6;
+  padding: 20px;
+}
+
+/* Header */
+header {
+  text-align: center;
+  margin-bottom: 40px;
+}
+
+header h1 {
+  font-size: 40px;
+  margin-bottom: 10px;
+}
+
+header .logo {
+  width: 150px;
+  height: auto;
+  display: block;
+  margin: 0 auto;
+}
+
+/* Sections */
+section {
+  max-width: 800px;
+  margin: 0 auto 30px auto;
+  padding: 20px;
+  background-color: #FFFFFF;
+  border-radius: 10px;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+}
+
+section h2 {
+  text-align: center;
+  font-size: 28px;
+  margin-bottom: 15px;
+}
+
+/* Lien stylé comme un bouton */
+.btn {
+  display: inline-block;
+  background-color: var(--bleu-fonce);
+  color: var(--blanc);
+  text-decoration: none;
+  padding: 10px 20px;
+  border-radius: 5px;
+  transition: background-color 0.3s ease;
+   margin-top: 20px;
+}
+
+.btn:hover {
+  background-color: #3A5F7F;
+}
+
+/* Centrer les éléments */
+.center {
+  text-align: center;
+}
